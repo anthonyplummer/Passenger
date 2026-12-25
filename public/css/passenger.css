@@ -1,0 +1,49 @@
+body {
+  background-color: #7b6a6a;
+  color: #1c1c1c;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.jumbotron {
+  background: #f7f1ea;
+  border: 4px double #c6a15b;
+}
+
+.ip {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.elementsTable {
+  width: 100%;
+  background: #fff;
+}
+
+#greeting {
+  background: aliceblue;
+  border-radius: 25px;
+  color: green;
+  border: 4.7px double gold;
+  margin: 2rem 0;
+  padding: 2rem;
+  text-align: center;
+}
+
+main.container {
+  background: rgba(255, 255, 255, 0.88);
+  border-radius: 6px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+footer {
+  padding-bottom: 2rem;
+}
+
+.navbar-form .btn-link {
+  color: #777;
+  padding-top: 15px;
+}
