@@ -16,6 +16,12 @@ Open http://127.0.0.1:8088/. The database is created at `data/passenger.sqlite`.
 php tests/smoke.php
 ```
 
+## GitHub Pages
+
+Pushes to `master` export a static guest-facing preview to GitHub Pages. The PHP
+app requires a PHP server for registration, login, profiles, and SQLite storage,
+so those server-side features are not available in the static Pages deployment.
+
 ## What this finishes
 
 The 2016–2019 tree was a Symfony 2.7 app that did not boot:
